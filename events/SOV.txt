@@ -1,0 +1,30 @@
+add_namespace = Iraqvcitorysov
+
+
+country_event = {
+	id = Iraqvcitorysov.1
+	title = Iraqvcitorysov.1.t
+	desc = Iraqvcitorysov.1.d
+
+	is_triggered_only = yes
+	option = {
+		name = "EURASIA FOREVER!"
+		add_political_power = 50
+		add_stability = 0.10
+		add_war_support = 0.25
+
+set_autonomy = {
+				target = MDE
+				autonomy_state = autonomy_integrated_puppet
+				freedom_level = 0.5
+			}
+			SOV = {
+				add_timed_idea = {
+					idea = RO_SOV_victory_in_iraq
+					days = 650
+				}
+			}
+	}
+
+
+}
