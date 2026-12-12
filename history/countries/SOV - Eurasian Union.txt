@@ -69,13 +69,6 @@ SOV = {
         freedom_level = 0.5
     }
 }
-SOV = {
-    set_autonomy = {
-        target = MDE
-        autonomy_state = autonomy_integrated_puppet
-        freedom_level = 0.5
-    }
-}
 			
 			
 			
