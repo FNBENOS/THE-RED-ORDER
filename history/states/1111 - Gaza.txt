@@ -1,0 +1,33 @@
+state = {
+	id = 1111
+	name = "STATE_1111"
+	manpower = 1127829
+	
+	state_category = city
+
+	history = {
+
+		owner = MDE
+		add_core_of = PAL
+
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 4
+			arms_factory = 1
+			air_base = 2
+			4088 = {
+				naval_base = 2
+			}
+		}
+		victory_points = {
+			4088 15 #GAZA
+		}
+		
+	}
+
+	provinces = {
+		4088
+	}
+
+	local_supplies = 0.0 
+}

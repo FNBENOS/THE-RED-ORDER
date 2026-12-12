@@ -1,0 +1,1575 @@
+defined_text = {
+	name = GetCulture
+	text = {
+		trigger = {
+			check_variable = { culture = 0 }
+		}
+		localization_key = culture_var.0
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 1 }
+		}
+		localization_key = culture_var.1
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 2 }
+		}
+		localization_key = culture_var.2
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 3 }
+		}
+		localization_key = culture_var.3
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 4 }
+		}
+		localization_key = culture_var.4
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 5 }
+		}
+		localization_key = culture_var.5
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 6 }
+		}
+		localization_key = culture_var.6
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 7 }
+		}
+		localization_key = culture_var.7
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 8 }
+		}
+		localization_key = culture_var.8
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 9 }
+		}
+		localization_key = culture_var.9
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 10 }
+		}
+		localization_key = culture_var.10
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 11 }
+		}
+		localization_key = culture_var.11
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 12 }
+		}
+		localization_key = culture_var.12
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 13 }
+		}
+		localization_key = culture_var.13
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 14 }
+		}
+		localization_key = culture_var.14
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 15 }
+		}
+		localization_key = culture_var.15
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 16 }
+		}
+		localization_key = culture_var.16
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 17 }
+		}
+		localization_key = culture_var.17
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 18 }
+		}
+		localization_key = culture_var.18
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 19 }
+		}
+		localization_key = culture_var.19
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 20 }
+		}
+		localization_key = culture_var.20
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 21 }
+		}
+		localization_key = culture_var.21
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 22 }
+		}
+		localization_key = culture_var.22
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 23 }
+		}
+		localization_key = culture_var.23
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 24 }
+		}
+		localization_key = culture_var.24
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 25 }
+		}
+		localization_key = culture_var.25
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 26 }
+		}
+		localization_key = culture_var.26
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 27 }
+		}
+		localization_key = culture_var.27
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 28 }
+		}
+		localization_key = culture_var.28
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 29 }
+		}
+		localization_key = culture_var.29
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 30 }
+		}
+		localization_key = culture_var.30
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 31 }
+		}
+		localization_key = culture_var.31
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 32 }
+		}
+		localization_key = culture_var.32
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 33 }
+		}
+		localization_key = culture_var.33
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 34 }
+		}
+		localization_key = culture_var.34
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 35 }
+		}
+		localization_key = culture_var.35
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 36 }
+		}
+		localization_key = culture_var.36
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 37 }
+		}
+		localization_key = culture_var.37
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 38 }
+		}
+		localization_key = culture_var.38
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 39 }
+		}
+		localization_key = culture_var.39
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 40 }
+		}
+		localization_key = culture_var.40
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 41 }
+		}
+		localization_key = culture_var.41
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 42 }
+		}
+		localization_key = culture_var.42
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 43 }
+		}
+		localization_key = culture_var.43
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 44 }
+		}
+		localization_key = culture_var.44
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 45 }
+		}
+		localization_key = culture_var.45
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 46 }
+		}
+		localization_key = culture_var.46
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 47 }
+		}
+		localization_key = culture_var.47
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 48 }
+		}
+		localization_key = culture_var.48
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 49 }
+		}
+		localization_key = culture_var.49
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 50 }
+		}
+		localization_key = culture_var.50
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 51 }
+		}
+		localization_key = culture_var.51
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 52 }
+		}
+		localization_key = culture_var.52
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 53 }
+		}
+		localization_key = culture_var.53
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 54 }
+		}
+		localization_key = culture_var.54
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 55 }
+		}
+		localization_key = culture_var.55
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 56 }
+		}
+		localization_key = culture_var.56
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 57 }
+		}
+		localization_key = culture_var.57
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 58 }
+		}
+		localization_key = culture_var.58
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 59 }
+		}
+		localization_key = culture_var.59
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 60 }
+		}
+		localization_key = culture_var.60
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 61 }
+		}
+		localization_key = culture_var.61
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 62 }
+		}
+		localization_key = culture_var.62
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 63 }
+		}
+		localization_key = culture_var.63
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 64 }
+		}
+		localization_key = culture_var.64
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 65 }
+		}
+		localization_key = culture_var.65
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 66 }
+		}
+		localization_key = culture_var.66
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 67 }
+		}
+		localization_key = culture_var.67
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 68 }
+		}
+		localization_key = culture_var.68
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 69 }
+		}
+		localization_key = culture_var.69
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 70 }
+		}
+		localization_key = culture_var.70
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 71 }
+		}
+		localization_key = culture_var.71
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 72 }
+		}
+		localization_key = culture_var.72
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 73 }
+		}
+		localization_key = culture_var.73
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 74 }
+		}
+		localization_key = culture_var.74
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 75 }
+		}
+		localization_key = culture_var.75
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 76 }
+		}
+		localization_key = culture_var.76
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 77 }
+		}
+		localization_key = culture_var.77
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 78 }
+		}
+		localization_key = culture_var.78
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 79 }
+		}
+		localization_key = culture_var.79
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 80 }
+		}
+		localization_key = culture_var.80
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 81 }
+		}
+		localization_key = culture_var.81
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 82 }
+		}
+		localization_key = culture_var.82
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 83 }
+		}
+		localization_key = culture_var.83
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 84 }
+		}
+		localization_key = culture_var.84
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 85 }
+		}
+		localization_key = culture_var.85
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 86 }
+		}
+		localization_key = culture_var.86
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 87 }
+		}
+		localization_key = culture_var.87
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 88 }
+		}
+		localization_key = culture_var.88
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 89 }
+		}
+		localization_key = culture_var.89
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 90 }
+		}
+		localization_key = culture_var.90
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 91 }
+		}
+		localization_key = culture_var.91
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 92 }
+		}
+		localization_key = culture_var.92
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 93 }
+		}
+		localization_key = culture_var.93
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 94 }
+		}
+		localization_key = culture_var.94
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 95 }
+		}
+		localization_key = culture_var.95
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 96 }
+		}
+		localization_key = culture_var.96
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 97 }
+		}
+		localization_key = culture_var.97
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 98 }
+		}
+		localization_key = culture_var.98
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 99 }
+		}
+		localization_key = culture_var.99
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 100 }
+		}
+		localization_key = culture_var.100
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 101 }
+		}
+		localization_key = culture_var.101
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 102 }
+		}
+		localization_key = culture_var.102
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 103 }
+		}
+		localization_key = culture_var.103
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 104 }
+		}
+		localization_key = culture_var.104
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 105 }
+		}
+		localization_key = culture_var.105
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 106 }
+		}
+		localization_key = culture_var.106
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 107 }
+		}
+		localization_key = culture_var.107
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 108 }
+		}
+		localization_key = culture_var.108
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 109 }
+		}
+		localization_key = culture_var.109
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 110 }
+		}
+		localization_key = culture_var.110
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 111 }
+		}
+		localization_key = culture_var.111
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 112 }
+		}
+		localization_key = culture_var.112
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 113 }
+		}
+		localization_key = culture_var.113
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 114 }
+		}
+		localization_key = culture_var.114
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 115 }
+		}
+		localization_key = culture_var.115
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 116 }
+		}
+		localization_key = culture_var.116
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 117 }
+		}
+		localization_key = culture_var.117
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 118 }
+		}
+		localization_key = culture_var.118
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 119 }
+		}
+		localization_key = culture_var.119
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 120 }
+		}
+		localization_key = culture_var.120
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 121 }
+		}
+		localization_key = culture_var.121
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 122 }
+		}
+		localization_key = culture_var.122
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 123 }
+		}
+		localization_key = culture_var.123
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 124 }
+		}
+		localization_key = culture_var.124
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 125 }
+		}
+		localization_key = culture_var.125
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 126 }
+		}
+		localization_key = culture_var.126
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 127 }
+		}
+		localization_key = culture_var.127
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 128 }
+		}
+		localization_key = culture_var.128
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 129 }
+		}
+		localization_key = culture_var.129
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 130 }
+		}
+		localization_key = culture_var.130
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 131 }
+		}
+		localization_key = culture_var.131
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 132 }
+		}
+		localization_key = culture_var.132
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 133 }
+		}
+		localization_key = culture_var.133
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 134 }
+		}
+		localization_key = culture_var.134
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 135 }
+		}
+		localization_key = culture_var.135
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 136 }
+		}
+		localization_key = culture_var.136
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 137 }
+		}
+		localization_key = culture_var.137
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 138 }
+		}
+		localization_key = culture_var.138
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 139 }
+		}
+		localization_key = culture_var.139
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 140 }
+		}
+		localization_key = culture_var.140
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 141 }
+		}
+		localization_key = culture_var.141
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 142 }
+		}
+		localization_key = culture_var.142
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 143 }
+		}
+		localization_key = culture_var.143
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 144 }
+		}
+		localization_key = culture_var.144
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 145 }
+		}
+		localization_key = culture_var.145
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 146 }
+		}
+		localization_key = culture_var.146
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 147 }
+		}
+		localization_key = culture_var.147
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 148 }
+		}
+		localization_key = culture_var.148
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 149 }
+		}
+		localization_key = culture_var.149
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 150 }
+		}
+		localization_key = culture_var.150
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 151 }
+		}
+		localization_key = culture_var.151
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 152 }
+		}
+		localization_key = culture_var.152
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 153 }
+		}
+		localization_key = culture_var.153
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 154 }
+		}
+		localization_key = culture_var.154
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 155 }
+		}
+		localization_key = culture_var.155
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 156 }
+		}
+		localization_key = culture_var.156
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 157 }
+		}
+		localization_key = culture_var.157
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 158 }
+		}
+		localization_key = culture_var.158
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 159 }
+		}
+		localization_key = culture_var.159
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 160 }
+		}
+		localization_key = culture_var.160
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 161 }
+		}
+		localization_key = culture_var.161
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 162 }
+		}
+		localization_key = culture_var.162
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 163 }
+		}
+		localization_key = culture_var.163
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 164 }
+		}
+		localization_key = culture_var.164
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 165 }
+		}
+		localization_key = culture_var.165
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 166 }
+		}
+		localization_key = culture_var.166
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 167 }
+		}
+		localization_key = culture_var.167
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 168 }
+		}
+		localization_key = culture_var.168
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 169 }
+		}
+		localization_key = culture_var.169
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 170 }
+		}
+		localization_key = culture_var.170
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 171 }
+		}
+		localization_key = culture_var.171
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 172 }
+		}
+		localization_key = culture_var.172
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 173 }
+		}
+		localization_key = culture_var.173
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 174 }
+		}
+		localization_key = culture_var.174
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 175 }
+		}
+		localization_key = culture_var.175
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 176 }
+		}
+		localization_key = culture_var.176
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 177 }
+		}
+		localization_key = culture_var.177
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 178 }
+		}
+		localization_key = culture_var.178
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 179 }
+		}
+		localization_key = culture_var.179
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 180 }
+		}
+		localization_key = culture_var.180
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 181 }
+		}
+		localization_key = culture_var.181
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 182 }
+		}
+		localization_key = culture_var.182
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 183 }
+		}
+		localization_key = culture_var.183
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 184 }
+		}
+		localization_key = culture_var.184
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 185 }
+		}
+		localization_key = culture_var.185
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 186 }
+		}
+		localization_key = culture_var.186
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 187 }
+		}
+		localization_key = culture_var.187
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 188 }
+		}
+		localization_key = culture_var.188
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 189 }
+		}
+		localization_key = culture_var.189
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 190 }
+		}
+		localization_key = culture_var.190
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 191 }
+		}
+		localization_key = culture_var.191
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 192 }
+		}
+		localization_key = culture_var.192
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 193 }
+		}
+		localization_key = culture_var.193
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 194 }
+		}
+		localization_key = culture_var.194
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 195 }
+		}
+		localization_key = culture_var.195
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 196 }
+		}
+		localization_key = culture_var.196
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 197 }
+		}
+		localization_key = culture_var.197
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 198 }
+		}
+		localization_key = culture_var.198
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 199 }
+		}
+		localization_key = culture_var.199
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 200 }
+		}
+		localization_key = culture_var.200
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 201 }
+		}
+		localization_key = culture_var.201
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 202 }
+		}
+		localization_key = culture_var.202
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 203 }
+		}
+		localization_key = culture_var.203
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 204 }
+		}
+		localization_key = culture_var.204
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 205 }
+		}
+		localization_key = culture_var.205
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 206 }
+		}
+		localization_key = culture_var.206
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 207 }
+		}
+		localization_key = culture_var.207
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 208 }
+		}
+		localization_key = culture_var.208
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 209 }
+		}
+		localization_key = culture_var.209
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 210 }
+		}
+		localization_key = culture_var.210
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 211 }
+		}
+		localization_key = culture_var.211
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 212 }
+		}
+		localization_key = culture_var.212
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 213 }
+		}
+		localization_key = culture_var.213
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 214 }
+		}
+		localization_key = culture_var.214
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 215 }
+		}
+		localization_key = culture_var.215
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 216 }
+		}
+		localization_key = culture_var.216
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 217 }
+		}
+		localization_key = culture_var.217
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 218 }
+		}
+		localization_key = culture_var.218
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 219 }
+		}
+		localization_key = culture_var.219
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 220 }
+		}
+		localization_key = culture_var.220
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 221 }
+		}
+		localization_key = culture_var.221
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 222 }
+		}
+		localization_key = culture_var.222
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 223 }
+		}
+		localization_key = culture_var.223
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 224 }
+		}
+		localization_key = culture_var.224
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 225 }
+		}
+		localization_key = culture_var.225
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 226 }
+		}
+		localization_key = culture_var.226
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 227 }
+		}
+		localization_key = culture_var.227
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 228 }
+		}
+		localization_key = culture_var.228
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 229 }
+		}
+		localization_key = culture_var.229
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 230 }
+		}
+		localization_key = culture_var.230
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 231 }
+		}
+		localization_key = culture_var.231
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 232 }
+		}
+		localization_key = culture_var.232
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 233 }
+		}
+		localization_key = culture_var.233
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 234 }
+		}
+		localization_key = culture_var.234
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 235 }
+		}
+		localization_key = culture_var.235
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 236 }
+		}
+		localization_key = culture_var.236
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 237 }
+		}
+		localization_key = culture_var.237
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 238 }
+		}
+		localization_key = culture_var.238
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 239 }
+		}
+		localization_key = culture_var.239
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 240 }
+		}
+		localization_key = culture_var.240
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 241 }
+		}
+		localization_key = culture_var.241
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 242 }
+		}
+		localization_key = culture_var.242
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 243 }
+		}
+		localization_key = culture_var.243
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 244 }
+		}
+		localization_key = culture_var.244
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 245 }
+		}
+		localization_key = culture_var.245
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 246 }
+		}
+		localization_key = culture_var.246
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 247 }
+		}
+		localization_key = culture_var.247
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 248 }
+		}
+		localization_key = culture_var.248
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 249 }
+		}
+		localization_key = culture_var.249
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 250 }
+		}
+		localization_key = culture_var.250
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 251 }
+		}
+		localization_key = culture_var.251
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 252 }
+		}
+		localization_key = culture_var.252
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 253 }
+		}
+		localization_key = culture_var.253
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 254 }
+		}
+		localization_key = culture_var.254
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 255 }
+		}
+		localization_key = culture_var.255
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 256 }
+		}
+		localization_key = culture_var.256
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 257 }
+		}
+		localization_key = culture_var.257
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 258 }
+		}
+		localization_key = culture_var.258
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 259 }
+		}
+		localization_key = culture_var.259
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 260 }
+		}
+		localization_key = culture_var.260
+	}
+	text = {
+		trigger = {
+			check_variable = { culture = 261 }
+		}
+		localization_key = culture_var.261
+	}
+}

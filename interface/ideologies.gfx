@@ -1,0 +1,21 @@
+spriteTypes = {
+
+
+	spriteType = {
+		name = "GFX_ideology_eurasian_system_group"
+		texturefile = "gfx/interface/ideologies/Eurasian_system.dds" # lub ścieżka do pliku .dds
+	}
+
+
+	spriteType = {
+		name = "GFX_ideology_Socialist_Eurasianism"
+		texturefile = "gfx/interface/ideologies/Socialist_Eurasianism.dds"
+	}
+
+
+	spriteType = {
+		name = "GFX_ideology_Nationalist_Eurasianism"
+		texturefile = "gfx/interface/ideologies/Nationalist_Eurasianism.dds"
+	}
+
+}

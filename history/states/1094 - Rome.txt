@@ -1,0 +1,28 @@
+state = {
+	id = 1094
+	name = "STATE_1094"
+	manpower = 4781971
+	
+	state_category = megalopolis
+
+	history = {
+		owner = WEU
+		victory_points = { 9904 41 }
+		victory_points = { 13413 25 }
+		victory_points = { 13419 20 }
+		buildings = {
+			infrastructure = 4
+			air_base = 8
+			arms_factory = 3
+			industrial_complex = 4
+
+		}
+		add_core_of = ITA
+	}
+
+	provinces = {
+		9904 13413 13419
+ 	}
+
+	local_supplies = 0.0 
+}

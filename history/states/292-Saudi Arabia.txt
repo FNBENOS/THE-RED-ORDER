@@ -1,0 +1,31 @@
+state={
+	id=292
+	name="STATE_292"
+	resources = {
+		aluminium = 26
+		oil = 337
+		steel = 11
+	}
+
+	history={
+		owner = SAU
+		buildings = {
+			infrastructure = 1
+			arms_factory = 1
+			industrial_complex = 3
+		}
+		victory_points = {
+			12813 5 
+		}
+		add_core_of = SAU
+
+	}
+
+	provinces={
+		5024 5093 7995 8004 8060 12813 12870 13527 13528 13529 13530 13544 13545 13546
+	}
+	manpower=789321
+	buildings_max_level_factor=1.000
+	state_category=city
+	local_supplies=0.000
+}

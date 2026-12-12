@@ -1,0 +1,30 @@
+﻿capital = 291 # Baghdad
+
+oob = "IRQ_2000"
+
+
+
+# Politics
+
+set_politics = {
+    ruling_party = nationalism
+	last_election = "1999.7.1"
+	election_frequency = 48
+    elections_allowed = no
+}
+
+set_popularities = {
+    eurasian_system = 0
+	reformed_communism = 0
+	socialism = 0
+	totalitarian_socialist = 0
+	social_liberal = 0
+    liberalism = 15
+	conservative = 0
+    nationalism = 85
+    monarchist = 0
+}
+
+#recruit_character = 	
+set_convoys = 0
+

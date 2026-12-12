@@ -1,0 +1,371 @@
+
+defined_text = {
+	name = GetRulingIdeologySubtype
+
+	text = {
+		trigger = {
+			has_country_leader_ideology = ingsoc_subideology
+		}
+		localization_key = ingsoc_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = neo_bolshevism_subideology
+		}
+		localization_key = neo_bolshevism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = juche_subideology
+		}
+		localization_key = juche_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = nguemaism_subideology
+		}
+		localization_key = nguemaism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = burmese_socialism_subideology
+		}
+		localization_key = burmese_socialism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = agrarian_bolshevism_subideology
+		}
+		localization_key = agrarian_bolshevism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = indsoc_subideology
+		}
+		localization_key = indsoc_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = managed_democracy_subideology
+		}
+		localization_key = managed_democracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = ai_dominion_subideology
+		}
+		localization_key = ai_dominion_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = hutu_supremacy_subideology
+		}
+		localization_key = hutu_supremacy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = cultism_subideology
+		}
+		localization_key = cultism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = fascism_subideology
+		}
+		localization_key = fascism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = national_socialism_subideology
+		}
+		localization_key = national_socialism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = imperial_restoration_movement_subideology
+		}
+		localization_key = imperial_restoration_movement_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = revised_eurasianism_subideology
+		}
+		localization_key = revised_eurasianism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = ethnonationalism_subideology
+		}
+		localization_key = ethnonationalism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = social_darwinism_subideology
+		}
+		localization_key = social_darwinism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = despotism_subideology
+		}
+		localization_key = despotism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = partisan_movement_subideology
+		}
+		localization_key = partisan_movement_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = theocracy_subideology
+		}
+		localization_key = theocracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = absolute_monarchy_subideology
+		}
+		localization_key = absolute_monarchy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = tridemism_subideology
+		}
+		localization_key = tridemism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = japanese_imperial_system_subideology
+		}
+		localization_key = japanese_imperial_system_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = american_separatism_subideology
+		}
+		localization_key = american_separatism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = texan_separatism_subideology
+		}
+		localization_key = texan_separatism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = russian_separatism_subideology
+		}
+		localization_key = russian_separatism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = czechoslovak_separatism_subideology
+		}
+		localization_key = czechoslovak_separatism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = tsarist_autocracy_subideology
+		}
+		localization_key = tsarist_autocracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = visionary_capitalism_subideology
+		}
+		localization_key = visionary_capitalism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = afrikan_autocracy_subideology
+		}
+		localization_key = afrikan_autocracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = authoritarian_democracy_subideology
+		}
+		localization_key = authoritarian_democracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = oligarchy_subideology
+		}
+		localization_key = oligarchy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = patriotic_democracy_subideology
+		}
+		localization_key = patriotic_democracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = minority_government_subideology
+		}
+		localization_key = minority_government_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = stratocracy_subideology
+		}
+		localization_key = stratocracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = dixiecrat_subideology
+		}
+		localization_key = dixiecrat_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = chiangist_tridemism_subideology
+		}
+		localization_key = chiangist_tridemism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = conservative_democracy_subideology
+		}
+		localization_key = conservative_democracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = rightwing_populism_subideology
+		}
+		localization_key = rightwing_populism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = market_conservatism_subideology
+		}
+		localization_key = market_conservatism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = liberal_conservatism_subideology
+		}
+		localization_key = liberal_conservatism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = right_tridemism_subideology
+		}
+		localization_key = right_tridemism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = liberal_democracy_subideology
+		}
+		localization_key = liberal_democracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = national_liberalism_subideology
+		}
+		localization_key = national_liberalism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = liberal_futurism_subideology
+		}
+		localization_key = liberal_futurism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = social_democracy_subideology
+		}
+		localization_key = social_democracy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = left_wing_populism_subideology
+		}
+		localization_key = left_wing_populism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = eco_populism_subideology
+		}
+		localization_key = eco_populism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = socialism_subideology
+		}
+		localization_key = socialism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = reformist_socialism_subideology
+		}
+		localization_key = reformist_socialism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = left_tridemism_subideology
+		}
+		localization_key = left_tridemism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = jacobinism_subideology
+		}
+		localization_key = jacobinism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = anarchy_subideology
+		}
+		localization_key = anarchy_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = communism_subideology
+		}
+		localization_key = communism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = marxism_leninism_subideology
+		}
+		localization_key = marxism_leninism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = stalinism_subideology
+		}
+		localization_key = stalinism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = maoism_subideology
+		}
+		localization_key = maoism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = marxism_leninism_maoism_subideology
+		}
+		localization_key = marxism_leninism_maoism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = nationalism_subideology
+		}
+		localization_key = nationalism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = ultranationalism_subideology
+		}
+		localization_key = ultranationalism_subideology
+	}
+	text = {
+		trigger = {
+			has_country_leader_ideology = ukrainian_nationalism_subideology
+		}
+		localization_key = ukrainian_nationalism_subideology
+	}
+}

@@ -1,0 +1,32 @@
+
+state={
+	id=3
+	name="STATE_3"
+	manpower = 1216838
+	resources={
+	}
+
+	state_category = city
+
+
+	history={
+	set_variable = { culture = 60 }
+		owner = CEU
+		victory_points = { 9620 9 }
+		victory_points = { 9638 12 }
+		victory_points = { 663 21 }
+		buildings = {
+			infrastructure = 4
+			arms_factory = 3
+			industrial_complex = 3
+			air_base = 4
+		}
+		add_core_of = SWI
+	}
+
+	provinces={
+		663 9638 11604 11623
+	}
+
+	local_supplies=0.0 
+}

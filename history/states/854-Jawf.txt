@@ -1,0 +1,22 @@
+state={
+	id=854
+	name="STATE_854"
+	provinces={
+		2057 4974 8101 10815 10901 13536 13539
+	}
+	history = {
+		owner = SAU
+		add_core_of = SAU
+		victory_points = { 13536 10 }
+		buildings = {
+			infrastructure = 3
+			industrial_complex = 1
+			arms_factory = 2
+			air_base = 2
+		}
+	}
+	manpower=306500
+	state_category=town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

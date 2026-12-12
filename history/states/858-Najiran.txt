@@ -1,0 +1,15 @@
+state={
+	id=858
+	name="STATE_858"
+	provinces={
+		5006 8030 10870 12768 13531 13533 13547 13548
+	}
+	history = {
+		owner = SAU
+		add_core_of = SAU
+	}
+	manpower=250981
+	state_category=town
+	buildings_max_level_factor=1.000
+	local_supplies=0.000
+}

@@ -1,0 +1,26 @@
+state={
+	id=9
+	name="STATE_9"
+	manpower = 1492600
+	
+	state_category = town
+	
+	history={
+		owner = CEU
+		victory_points = { 6418 3 }
+		victory_points = { 9569 3 }
+		buildings = {
+			infrastructure = 4
+			industrial_complex = 1
+			anti_air_building = 2
+			air_base = 2
+		}
+		add_core_of = CZE
+	}
+
+	provinces={
+		445 494 583 3462 6418 6440 6592 9414 9421 9429 9541 9569 11556 
+	}
+
+	local_supplies=0.0 
+}

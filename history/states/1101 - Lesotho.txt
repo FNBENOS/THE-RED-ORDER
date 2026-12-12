@@ -1,0 +1,27 @@
+state={
+	id=1101
+	name="STATE_1101"
+	manpower = 762157
+	
+	state_category = town
+
+
+	history={
+		owner = LST
+		buildings = {
+			infrastructure = 3 
+			industrial_complex = 1
+			air_base = 1
+		}
+		victory_points = {
+			4556 3 
+		}
+		add_core_of = LST
+	}
+
+	provinces={
+		4556 13425 13426
+	}
+
+	local_supplies=0.0 
+}

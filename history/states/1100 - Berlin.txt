@@ -1,0 +1,41 @@
+state = {
+	id = 1100
+	name = "STATE_1100"
+	manpower = 7265029
+	buildings_max_level_factor = 1
+
+	state_category = megalopolis
+
+	history = {
+	set_variable = { culture = 70 }
+
+		owner = CEU
+		add_core_of = GER
+
+		victory_points = {
+			6521 50
+		}
+		victory_points = {
+			13423 40
+		}
+		victory_points = {
+			13424 42
+		}
+
+		buildings = {
+			infrastructure = 4
+			arms_factory = 9
+			industrial_complex = 4
+			anti_air_building = 2
+			air_base = 6
+		}
+
+
+	}
+
+	provinces = {
+		6521 13423 13424
+	}
+
+	local_supplies = 0.0 
+}

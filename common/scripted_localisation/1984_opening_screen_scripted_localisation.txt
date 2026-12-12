@@ -1,0 +1,876 @@
+defined_text = {
+	name = GetOpeningScreenPicture
+	text = {
+		trigger = {
+			tag = OCA
+		}
+		localization_key = GFX_OCA_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = ASO
+				tag = ATW
+				tag = CAP
+				tag = ATR
+				tag = NTH
+				tag = PRA
+				tag = BRE
+				tag = YSE
+				tag = SLT
+				tag = MTO
+				tag = LKT
+				tag = MRD
+				tag = LRT
+				tag = GRP
+			}
+		}
+		localization_key = GFX_OCA_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = TSC
+		}
+		localization_key = GFX_TSC_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = PNO
+		}
+		localization_key = GFX_PNO_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = FRT
+		}
+		localization_key = GFX_FRT_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = ENG
+		}
+		localization_key = GFX_ENG_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = USA
+		}
+		localization_key = GFX_USA_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = FLR
+		}
+		localization_key = GFX_FLR_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = TEX
+		}
+		localization_key = GFX_TEX_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = RHO
+		}
+		localization_key = GFX_RHO_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = EUR
+		}
+		localization_key = GFX_EUR_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = EEU
+				tag = DBL
+				tag = DDP
+				tag = DBK
+				tag = KUB
+				tag = DCU
+				tag = SIB
+				tag = CAS
+				tag = ANA
+				tag = BLK
+				tag = CEU
+				tag = SSC
+				tag = MED
+				tag = WEU
+			}
+		}
+		localization_key = GFX_EUR_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = FRA
+		}
+		localization_key = GFX_FRA_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = RUS
+		}
+		localization_key = GFX_RUS_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = SOV
+		}
+		localization_key = GFX_SOV_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = CZE
+		}
+		localization_key = GFX_CZE_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = ESA
+		}
+		localization_key = GFX_ESA_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = TKR
+				tag = TMC
+				tag = GBI
+				tag = NCH
+				tag = SCH
+				tag = YGT
+				tag = KUN
+				tag = ETI
+			}
+		}
+		localization_key = GFX_ESA_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = CHI
+		}
+		localization_key = GFX_CHI_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = JAP
+		}
+		localization_key = GFX_JAP_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = UKR
+		}
+		localization_key = GFX_UKR_Opening_Screen_Picture
+	}
+	text = {
+		trigger = {
+			tag = NOV
+		}
+		localization_key = GFX_NOV_Opening_Screen_Picture
+	}
+	text = {
+		localization_key = GFX_NO_CONTENT_Opening_Screen_Picture_Strip
+	}
+}
+
+defined_text = {
+	name = GetOpeningScreenTitle
+	text = {
+		trigger = {
+			tag = OCA
+		}
+		localization_key = 1984_Opening_Screen_OCA_Title_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = ASO
+				tag = ATW
+				tag = CAP
+				tag = ATR
+				tag = NTH
+				tag = PRA
+				tag = BRE
+				tag = YSE
+				tag = SLT
+				tag = MTO
+				tag = LKT
+				tag = MRD
+				tag = LRT
+				tag = GRP
+			}
+		}
+		localization_key = 1984_Opening_Screen_OCA_Province_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = PNO
+		}
+		localization_key = 1984_Opening_Screen_PNO_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = TSC
+		}
+		localization_key = 1984_Opening_Screen_TSC_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = FRT
+		}
+		localization_key = 1984_Opening_Screen_FRT_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = ENG
+		}
+		localization_key = 1984_Opening_Screen_ENG_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = USA
+		}
+		localization_key = 1984_Opening_Screen_USA_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = FLR
+		}
+		localization_key = 1984_Opening_Screen_FLR_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = TEX
+		}
+		localization_key = 1984_Opening_Screen_TEX_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = RHO
+		}
+		localization_key = 1984_Opening_Screen_RHO_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = EUR
+		}
+		localization_key = 1984_Opening_Screen_EUR_Title_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = EEU
+				tag = DBL
+				tag = DDP
+				tag = DBK
+				tag = KUB
+				tag = DCU
+				tag = SIB
+				tag = CAS
+				tag = ANA
+				tag = BLK
+				tag = CEU
+				tag = SSC
+				tag = MED
+				tag = WEU
+			}
+		}
+		localization_key = 1984_Opening_Screen_EUR_Province_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = FRA
+		}
+		localization_key = 1984_Opening_Screen_FRA_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = RUS
+		}
+		localization_key = 1984_Opening_Screen_RUS_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = CZE
+		}
+		localization_key = 1984_Opening_Screen_CZE_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = SOV
+		}
+		localization_key = 1984_Opening_Screen_SOV_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = ESA
+		}
+		localization_key = 1984_Opening_Screen_ESA_Title_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = TKR
+				tag = TMC
+				tag = GBI
+				tag = NCH
+				tag = SCH
+				tag = YGT
+				tag = KUN
+				tag = ETI
+			}
+		}
+		localization_key = 1984_Opening_Screen_ESA_Province_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = CHI
+		}
+		localization_key = 1984_Opening_Screen_CHI_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = JAP
+		}
+		localization_key = 1984_Opening_Screen_JAP_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = UKR
+		}
+		localization_key = 1984_Opening_Screen_UKR_Title_TT
+	}
+	text = {
+		trigger = {
+			tag = NOV
+		}
+		localization_key = 1984_Opening_Screen_NOV_Title_TT
+	}
+	text = {
+		localization_key = 1984_Opening_Screen_NO_CONTENT_Title_TT
+	}
+}
+
+defined_text = {
+	name = GetOpeningScreenDesc
+	text = {
+		trigger = {
+			tag = OCA
+		}
+		localization_key = 1984_Opening_Screen_OCA_Desc_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = ASO
+				tag = ATW
+				tag = CAP
+				tag = ATR
+				tag = NTH
+				tag = PRA
+				tag = BRE
+				tag = YSE
+				tag = SLT
+				tag = MTO
+				tag = LKT
+				tag = MRD
+				tag = LRT
+				tag = GRP
+			}
+		}
+		localization_key = 1984_Opening_Screen_OCA_Province_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = TSC
+		}
+		localization_key = 1984_Opening_Screen_TSC_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = PNO
+		}
+		localization_key = 1984_Opening_Screen_PNO_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FRT
+		}
+		localization_key = 1984_Opening_Screen_FRT_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = ENG
+		}
+		localization_key = 1984_Opening_Screen_ENG_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = USA
+		}
+		localization_key = 1984_Opening_Screen_USA_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FLR
+		}
+		localization_key = 1984_Opening_Screen_FLR_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = TEX
+		}
+		localization_key = 1984_Opening_Screen_TEX_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = RHO
+		}
+		localization_key = 1984_Opening_Screen_RHO_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FRT
+		}
+		localization_key = 1984_Opening_Screen_FRT_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = EUR
+		}
+		localization_key = 1984_Opening_Screen_EUR_Desc_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = EEU
+				tag = DBL
+				tag = DDP
+				tag = DBK
+				tag = KUB
+				tag = DCU
+				tag = SIB
+				tag = CAS
+				tag = ANA
+				tag = BLK
+				tag = CEU
+				tag = SSC
+				tag = MED
+				tag = WEU
+			}
+		}
+		localization_key = 1984_Opening_Screen_EUR_Province_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FRA
+		}
+		localization_key = 1984_Opening_Screen_FRA_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = RUS
+		}
+		localization_key = 1984_Opening_Screen_RUS_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = CZE
+		}
+		localization_key = 1984_Opening_Screen_CZE_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = SOV
+		}
+		localization_key = 1984_Opening_Screen_SOV_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = ESA
+		}
+		localization_key = 1984_Opening_Screen_ESA_Desc_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = TKR
+				tag = TMC
+				tag = GBI
+				tag = NCH
+				tag = SCH
+				tag = YGT
+				tag = KUN
+				tag = ETI
+			}
+		}
+		localization_key = 1984_Opening_Screen_ESA_Province_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = CHI
+		}
+		localization_key = 1984_Opening_Screen_CHI_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = JAP
+		}
+		localization_key = 1984_Opening_Screen_JAP_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = UKR
+		}
+		localization_key = 1984_Opening_Screen_UKR_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = NOV
+		}
+		localization_key = 1984_Opening_Screen_NOV_Desc_TT
+	}
+}
+
+defined_text = {
+	name = GetOpeningScreenGPDesc
+	text = {
+		trigger = {
+			tag = OCA
+		}
+		localization_key = 1984_Opening_Screen_OCA_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = ASO
+				tag = ATW
+				tag = CAP
+				tag = ATR
+				tag = NTH
+				tag = PRA
+				tag = BRE
+				tag = YSE
+				tag = SLT
+				tag = MTO
+				tag = LKT
+				tag = MRD
+				tag = LRT
+				tag = GRP
+			}
+		}
+		localization_key = 1984_Opening_Screen_OCA_Province_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = TSC
+		}
+		localization_key = 1984_Opening_Screen_TSC_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = PNO
+		}
+		localization_key = 1984_Opening_Screen_PNO_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FRT
+		}
+		localization_key = 1984_Opening_Screen_FRT_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = ENG
+		}
+		localization_key = 1984_Opening_Screen_ENG_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = USA
+		}
+		localization_key = 1984_Opening_Screen_USA_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FLR
+		}
+		localization_key = 1984_Opening_Screen_FLR_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = TEX
+		}
+		localization_key = 1984_Opening_Screen_TEX_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = RHO
+		}
+		localization_key = 1984_Opening_Screen_RHO_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = EUR
+		}
+		localization_key = 1984_Opening_Screen_EUR_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = EEU
+				tag = DBL
+				tag = DDP
+				tag = DBK
+				tag = KUB
+				tag = DCU
+				tag = SIB
+				tag = CAS
+				tag = ANA
+				tag = BLK
+				tag = CEU
+				tag = SSC
+				tag = MED
+				tag = WEU
+			}
+		}
+		localization_key = 1984_Opening_Screen_EUR_Province_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = FRA
+		}
+		localization_key = 1984_Opening_Screen_FRA_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = RUS
+		}
+		localization_key = 1984_Opening_Screen_RUS_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = CZE
+		}
+		localization_key = 1984_Opening_Screen_CZE_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = SOV
+		}
+		localization_key = 1984_Opening_Screen_SOV_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = ESA
+		}
+		localization_key = 1984_Opening_Screen_ESA_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = TKR
+				tag = TMC
+				tag = GBI
+				tag = NCH
+				tag = SCH
+				tag = YGT
+				tag = KUN
+				tag = ETI
+			}
+		}
+		localization_key = 1984_Opening_Screen_ESA_Province_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = CHI
+		}
+		localization_key = 1984_Opening_Screen_CHI_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = JAP
+		}
+		localization_key = 1984_Opening_Screen_JAP_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = UKR
+		}
+		localization_key = 1984_Opening_Screen_UKR_Gameplay_Paths_Desc_TT
+	}
+	text = {
+		trigger = {
+			tag = NOV
+		}
+		localization_key = 1984_Opening_Screen_NOV_Gameplay_Paths_Desc_TT
+	}
+}
+
+defined_text = {
+	name = GetOpeningScreenButton
+	text = {
+		trigger = {
+			tag = OCA
+		}
+		localization_key = 1984_Opening_Screen_OCA_Button_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = TSC
+				tag = ASO
+				tag = ATW
+				tag = SIE
+				tag = AMA
+				tag = CAP
+				tag = ATR
+			}
+		}
+		localization_key = 1984_Opening_Screen_OCA_Province_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = PNO
+		}
+		localization_key = 1984_Opening_Screen_PNO_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = FRT
+		}
+		localization_key = 1984_Opening_Screen_FRT_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = ENG
+		}
+		localization_key = 1984_Opening_Screen_ENG_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = USA
+		}
+		localization_key = 1984_Opening_Screen_USA_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = FLR
+		}
+		localization_key = 1984_Opening_Screen_FLR_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = TEX
+		}
+		localization_key = 1984_Opening_Screen_TEX_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = RHO
+		}
+		localization_key = 1984_Opening_Screen_RHO_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = EUR
+		}
+		localization_key = 1984_Opening_Screen_EUR_Button_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = EEU
+				tag = DBL
+				tag = DDP
+				tag = DBK
+				tag = KUB
+				tag = DCU
+				tag = SIB
+				tag = CAS
+				tag = ANA
+				tag = BLK
+				tag = CEU
+				tag = SSC
+				tag = MED
+				tag = WEU
+			}
+		}
+		localization_key = 1984_Opening_Screen_EUR_Province_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = FRA
+		}
+		localization_key = 1984_Opening_Screen_FRA_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = RUS
+		}
+		localization_key = 1984_Opening_Screen_RUS_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = CZE
+		}
+		localization_key = 1984_Opening_Screen_CZE_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = SOV
+		}
+		localization_key = 1984_Opening_Screen_SOV_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = ESA
+		}
+		localization_key = 1984_Opening_Screen_ESA_Button_TT
+	}
+	text = {
+		trigger = {
+			OR = {
+				tag = TKR
+				tag = TMC
+				tag = GBI
+				tag = NCH
+				tag = SCH
+				tag = YGT
+				tag = KUN
+				tag = ETI
+			}
+		}
+		localization_key = 1984_Opening_Screen_ESA_Province_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = CHI
+		}
+		localization_key = 1984_Opening_Screen_CHI_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = JAP
+		}
+		localization_key = 1984_Opening_Screen_JAP_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = UKR
+		}
+		localization_key = 1984_Opening_Screen_UKR_Button_TT
+	}
+	text = {
+		trigger = {
+			tag = NOV
+		}
+		localization_key = 1984_Opening_Screen_NOV_Button_TT
+	}
+	text = {
+		localization_key = 1984_Opening_Screen_NO_CONTENT_Button_TT
+	}
+}
