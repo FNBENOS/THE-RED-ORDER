@@ -1,0 +1,14 @@
+RO_great_iraqi_revolt_usa_category = {
+	icon = GFX_iraqi_revolt
+	picture = GFX_PROXY_Iraqi_cw_cat_banner
+
+	allowed = {
+			original_tag = USA
+		}
+
+	visible = {
+			tag = USA
+	}
+
+	priority = 90
+}

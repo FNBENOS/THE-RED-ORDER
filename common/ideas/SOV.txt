@@ -1,0 +1,46 @@
+ideas = {
+	country = {
+		RO_SOV_victory_in_iraq = {
+			picture = GFX_SOV_vic_iraq
+
+			allowed = {
+				always = yes
+				tag = SOV
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				supply_consumption_factor = -0.20
+				supply_node_range = 0.15
+				fuel_gain_factor = 0.15
+				production_oil_factor = 0.15
+				out_of_supply_factor = -0.15
+			}
+		}
+	}
+	country = {
+		RO_sov_iraq_volunteers_cap_idea = {
+			picture = nothing
+
+			allowed = {
+				always = yes
+				tag = SOV
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				send_volunteer_size = 2
+			}
+		}
+	}
+}

@@ -1,0 +1,46 @@
+ideas = {
+	country = {
+		RO_USA_victory_in_iraq = {
+			picture = GFX_USA_vic_iraq
+
+			allowed = {
+				always = yes
+				tag = USA
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				supply_consumption_factor = -0.20
+				supply_node_range = 0.15
+				fuel_gain_factor = 0.15
+				production_oil_factor = 0.15
+				out_of_supply_factor = -0.15
+			}
+		}
+	}
+	country = {
+		RO_usa_iraq_volunteers_cap_idea = {
+			picture = GFX_USA_vic_iraq
+
+			allowed = {
+				always = yes
+				tag = USA
+			}
+
+			allowed_civil_war = {
+				always = yes
+			}
+
+			removal_cost = -1
+
+			modifier = {
+				send_volunteer_size = 2
+			}
+		}
+	}
+}
